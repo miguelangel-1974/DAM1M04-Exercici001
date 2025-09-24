@@ -40,3 +40,12 @@ a:hover {
     color: pink;
     cursor: pointer;
 }
+
+p::before {
+    content: "👉";
+    color: blue;
+}
+p::after {
+    content: "✔";
+    color: green;
+}
