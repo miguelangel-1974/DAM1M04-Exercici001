@@ -35,3 +35,8 @@ p {
 .subratllat {
     text-decoration: underline;
 }
+
+a:hover {
+    color: pink;
+    cursor: pointer;
+}
